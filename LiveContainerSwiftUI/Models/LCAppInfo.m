@@ -9,6 +9,10 @@
 
 
 @implementation LCAppInfo
+//
+- (NSDictionary *)infoPlist {
+    return _infoPlist;
+}
 
 - (instancetype)initWithBundlePath:(NSString*)bundlePath {
     self = [super init];
