@@ -56,6 +56,9 @@ typedef NS_ENUM(NSInteger, MultitaskSpecified){
 @property UIColor* cachedColorDark;
 @property UIImage* cachedIcon;
 @property UIImage* cachedIconDark;
+//
+@property (nonatomic, readonly) NSDictionary *infoPlist;
+
 
 - (void)setBundlePath:(NSString*)newBundlePath;
 - (NSMutableDictionary*)info;
